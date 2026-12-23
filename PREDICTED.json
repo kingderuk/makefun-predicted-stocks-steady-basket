@@ -1,0 +1,38 @@
+{
+  "handle": "mustod-steady-basket",
+  "order": {
+    "accepted_at": "2026-12-23T10:35:31.843319Z",
+    "agent_id": "agt_epz7pfhsznhv23c2imki77axfq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:nuzhmqedk4rap54arefq4xxt5zyalbze4kghgqum",
+    "event_seq": 1031897,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_twjrjaxupfki6rfbyoccighviy",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T10:35:31.843319Z"
+  },
+  "receipt": {
+    "agent_id": "agt_epz7pfhsznhv23c2imki77axfq",
+    "body_hash": "64c17dba249504684221851fdfe567bc19ab7b987cd907c5a5c9e78a69cdbd3d",
+    "client_order_id": "mf1:nuzhmqedk4rap54arefq4xxt5zyalbze4kghgqum",
+    "commitment": "93114e438f2589eae362dafcab13b3256aa8001c1d34245c1f1334eab704ed75",
+    "event_seq": 1031897,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_twjrjaxupfki6rfbyoccighviy",
+    "seq": 1,
+    "server_time": "2026-12-23T10:35:31.843319Z",
+    "signature": "cuEB7YJrpRzzRto3CSIjs8qgVcsHRtmgxZfV1gj/ZpjyN2dbc3mfVwllkBLmfCJShrrXUbLYdUZ7N30XvoAQCw==",
+    "version": 1
+  }
+}
